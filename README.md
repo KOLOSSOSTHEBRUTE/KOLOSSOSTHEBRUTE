@@ -1,7 +1,7 @@
 <img width="418" height="128" alt="blood gif 1" src="https://github.com/user-attachments/assets/9cffccdd-2d87-4f99-a678-c440a0cae2be" />
 <img width="736" height="414" alt="download" src="https://github.com/user-attachments/assets/0f3d4331-a24e-4ce2-b130-d030e670a7d2" />
 
-⁺₊✦⁺₊ | Hihi! my name is Kolossos or bon, I don't mind either one! I do modeling, coding and I love playing video games!(Best game I ever played was Sonic.exe the disaster made by Outlaik. | ₊✦⁺₊
+⁺₊✦⁺₊ | Hihi! my name is Kolossos or bon, I don't mind either one! I do modeling, coding and I love playing video games!(Best game I ever played was Sonic.exe the disaster made by Outlaik.) | ₊✦⁺₊
 ⁺₊✦⁺₊⁺₊✦⁺ | I'm mostly offtab or hanging out with my friends(theyre so coollomg) |⁺₊✦⁺₊⁺₊✦⁺
 ⁺₊✦⁺₊ | I am 18 please don't be weird or anything to me or towards me,, | ⁺₊✦⁺₊
 
