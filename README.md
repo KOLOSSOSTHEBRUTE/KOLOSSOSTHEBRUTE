@@ -13,7 +13,7 @@
 
 ⁺₊✦⁺₊ // Stuff I'm into!! ; Sonic, Sonic.exe, Forsaken, Die of death, Dandys world, Murder Drones, The amazing digital circus, Route 06, Clean Crew, Regretevator, Pressure, doors, grace, Phighting, TF2, pursuitcore, Blocktales, Deltarune/Undertale, Welcome Home, Poppy Playtime, FNaF and a Bunch more!! \\ ⁺₊✦⁺₊
 
-⁺₊✦⁺₊ || Hey you should check out my coolio friends!! ; https://github.com/ChaoszControl , https://github.com/HEDGYMAJIN , https://github.com/hottopicxz , https://github.com/MaverickHunter-X , https://github.com/CuteAngeliee ( MORE SOON THEY JUST NEED TO MAKE THEIR GITSO OK...) || ⁺₊✦⁺₊
+⁺₊✦⁺₊ || Hey you should check out my coolio friends!! ; https://github.com/ChaoszControl , https://github.com/HEDGYMAJIN , https://github.com/hottopicxz , https://github.com/MaverickHunter-X , https://github.com/CuteAngeliee , https://github.com/GOOD-FOR-NOTHING-CRIMINAL , https://github.com/LanolinKisser !! ( MORE SOON THEY JUST NEED TO MAKE THEIR GITSO OK...) || ⁺₊✦⁺₊
 
 <img width="736" height="414" alt="Aura farming beast" src="https://github.com/user-attachments/assets/8e35b191-51cc-4e56-925b-b7a731bb6e98" />
 <img width="418" height="128" alt="blood gif 1" src="https://github.com/user-attachments/assets/a5b77caf-b314-47c5-89d5-5623abd46c7c" />
