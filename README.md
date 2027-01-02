@@ -11,7 +11,7 @@
 
 ⁺₊✦⁺₊⁺₊✦⁺₊ || Sark & Sark prime DNI!! I'm sorry I just don't really like the character. || DNI ProShippers & DarkShippers.⁺₊✦⁺₊⁺₊✦⁺₊
 
-⁺₊✦⁺₊ // Fandoms I'm in!! ; Sonic, Sonic.exe, Forsaken, Die of death, Dandys world, Murder Drones, The amazing digital circus, Route 06, Clean Crew, Regretevator, Pressure, doors, grace, Phighting, TF2, pursuitcore, Blocktales, Deltarune/Undertale, Welcome Home, Poppy Playtime, FNaF and a Bunch more!! \\ ⁺₊✦⁺₊
+⁺₊✦⁺₊ // Stuff I'm into!! ; Sonic, Sonic.exe, Forsaken, Die of death, Dandys world, Murder Drones, The amazing digital circus, Route 06, Clean Crew, Regretevator, Pressure, doors, grace, Phighting, TF2, pursuitcore, Blocktales, Deltarune/Undertale, Welcome Home, Poppy Playtime, FNaF and a Bunch more!! \\ ⁺₊✦⁺₊
 
 ⁺₊✦⁺₊ || Hey you should check out my coolio friends!! ; https://github.com/ChaoszControl , https://github.com/HEDGYMAJIN , https://github.com/hottopicxz , https://github.com/MaverickHunter-X , https://github.com/CuteAngeliee ( MORE SOON THEY JUST NEED TO MAKE THEIR GITSO OK...) || ⁺₊✦⁺₊
 
